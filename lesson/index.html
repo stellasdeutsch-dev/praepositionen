@@ -526,6 +526,100 @@ html.gs .rv{transition:none}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 
+<style data-polish>
+/* phone first: a paper city. concrete ground, printed cards, one ball that never lies about its case */
+:root{--mute:#566479;--pap:url(../media/tx-paper.webp);--con:url(../media/tx-concrete.webp);--akt:#A85B00;--gent:#4F7212;--out:cubic-bezier(.22,1,.36,1);--orange2:#EE9A17}
+body{background:var(--pap) 0 0/256px,var(--bg)}
+section{padding:72px 0}
+/* repairs */
+.float .ic{position:static;width:1em;height:1em;inset:auto}
+.tagpill{width:fit-content;justify-self:start;line-height:1.3;font-size:13.5px}
+.shead.center .tagpill{justify-self:center}
+.mini-story{border-left:0;position:relative;border-radius:4px 22px 22px 22px;background:var(--pap) 0 0/256px,#FFFDF8;margin-top:12px}
+.mini-story::before{content:"";position:absolute;left:22px;top:-13px;width:84px;height:26px;rotate:-3deg;background:var(--pap) 0 0/128px,rgba(247,176,52,.88);clip-path:polygon(0 0,3% 25%,0 50%,3% 75%,0 100%,100% 100%,97% 75%,100% 50%,97% 25%,100% 0)}
+.mini-story p{font-size:16px}
+.room .ball{translate:-50% -50%}
+.room.rest .ball{animation:none}
+.c-gen,.row b em.gen,.rl .cs{color:var(--gent)}
+.row b em.akk,.wo.akk .out mark,.phrase .pq u,.qq u,.rl .cs.akk,.dogfu b{color:var(--akt)}
+.mg .b{color:var(--akt)}
+/* type */
+.minis small,.kc small,.mg small,.tl .tlbl,.row span,.cupcap span,.wpills button span,.footn,.hnote,.rule2>div,.stg4 .val,.phonepill small,.post .who small{font-size:13px}
+.row b{font-size:16px}.tlru,.out p,.qh,.qx,.kara p,.bc p{font-size:15px}
+.navpill a{font-size:14px;padding:12px 12px}
+/* touch */
+.btn{min-height:54px;transition:translate .18s var(--out),scale .18s var(--out),background .2s}
+.btn:active,.pgrid button:active,.wpills button:active,.qo button:active,.toggle button:active,.tpills button:active,.bc:active,.mini:active,.mg:active{scale:.97}
+.say{width:46px;height:46px}.tabs a,.toggle button,.tpills button{min-height:46px;display:inline-flex;align-items:center}
+.pgrid button{min-height:50px}.qo button{min-height:54px}
+:where(a,button,[tabindex]):focus-visible{outline:3px solid var(--indigo2);outline-offset:3px}
+@media (hover:hover){.bc{transition:translate .25s var(--out)}.bc:hover{translate:0 -4px}.bc:hover .phx{scale:1.06}.pgrid button:hover:not([aria-pressed=true]),.wpills button:hover,.qo button:hover:not(:disabled){background:var(--sky2)}}
+/* hero: flat paper sky, concrete towers */
+.hcard{background:var(--pap) 0 0/256px,#A9CDEE;min-height:min(86svh,740px)}
+.city::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22px;background:var(--con) 0 0/256px,#8FA0B4}
+.city svg.big{filter:none}
+.hnote{background:var(--pap) 0 0/256px,#F2F7FC;border-radius:14px;padding:10px 14px;box-shadow:0 10px 16px -14px rgba(22,58,108,.8);position:relative;z-index:6}
+.hnote .doc{display:none}
+.float{box-shadow:0 10px 16px -10px rgba(22,58,108,.8);z-index:6}
+/* printed photos */
+.strip{display:block;width:100%;height:auto;aspect-ratio:5/2;object-fit:cover;margin:0 0 -26px;filter:grayscale(.35) contrast(1.05);clip-path:polygon(0 4%,7% 0,18% 5%,31% 1%,44% 4%,58% 0,72% 5%,85% 1%,100% 4%,100% 93%,92% 98%,80% 92%,67% 98%,53% 93%,40% 99%,27% 93%,14% 98%,0 93%)}
+.thread{position:relative;z-index:1}
+.post{background:var(--pap) 0 0/256px,#FFFEFB;min-height:0;border-radius:18px}
+.post .av{background:var(--navy)}
+.bc{background:var(--pap) 0 0/256px,var(--cc)!important;min-height:196px;padding:22px 20px;isolation:isolate}
+.bc.or{--cc:#EE9A17;color:#2A1A02}.bc.in{--cc:#383D9C}.bc.gr{--cc:#8FBF33;color:#1C2A05}.bc.lt{--cc:#fff}
+.bc.or .preps span,.bc.gr .preps span{background:rgba(255,255,255,.55)}
+.bc p{opacity:1}.bc h3{font-size:22px}.bc h3,.bc p,.bc .preps{max-width:56%}.bc .preps span{font-size:13px}
+.bc .obj{display:none}
+.bc .phx{position:absolute;right:0;top:0;height:100%;width:42%;max-width:none;object-fit:cover;z-index:-1;clip-path:polygon(14% 0,100% 0,100% 100%,0 100%,7% 88%,1% 76%,9% 63%,3% 50%,12% 37%,6% 24%,15% 12%);filter:grayscale(1) contrast(1.1);mix-blend-mode:luminosity;transition:scale .5s var(--out);transform-origin:100% 50%}
+.bc.or .phx,.bc.gr .phx{filter:grayscale(1) brightness(1.12)}
+.bc.lt .phx{mix-blend-mode:normal;filter:grayscale(1) sepia(1) hue-rotate(178deg) saturate(1.7) brightness(.98)}
+.bc .bnum{background:rgba(255,255,255,.92);color:var(--navy);opacity:1;border-radius:99px;padding:6px 9px;right:12px;top:12px}
+/* the room */
+.room{background:var(--pap) 0 0/256px,#EAF2FB;aspect-ratio:16/12}
+.room::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12%;background:var(--con) 0 0/200px,#B9C7D8;z-index:0}
+.room .kf{font-size:12px;letter-spacing:.02em}
+.arc{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:visible}
+.arc path{fill:none;stroke:var(--akt);stroke-width:3;stroke-dasharray:3 8;stroke-linecap:round}
+.arc .hd{stroke-dasharray:none}
+.shade{position:absolute;height:5px;width:9%;border-radius:50%;background:rgba(22,40,70,.35);translate:-50% 0;z-index:2;pointer-events:none}
+.rule2>div{transition:scale .3s var(--out),opacity .3s,box-shadow .3s}
+.wo .rule2>div:last-child,.wo.akk .rule2>div:first-child{opacity:.5;scale:.97}
+.wo.akk .rule2>div:last-child{opacity:1;scale:1}
+/* cup, sorter, receipt */
+.cupstage{background:var(--pap) 0 0/256px,#8FBF33}
+.tlcard,.sorter,.kara,.quiz{background:var(--pap) 0 0/256px,#fff}
+.mg{background:var(--pap) 0 0/256px,#fff}
+.pile{background:var(--con) 0 0/256px,#DDE4ED}
+/* cheat cards: icon beside the title, no empty half */
+.cond{min-height:0;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;background:var(--pap) 0 0/256px,#fff;box-shadow:var(--sh);padding:18px}
+.cond .sq{grid-row:span 2;margin:0;background:var(--sky2)}
+.cond h4,.cond p{max-width:none}.cond h4{align-self:end;margin:0}.cond p{font-size:15.5px}
+.cond .obj{display:none}
+.bluecard{background:var(--con) 0 0/256px,var(--navy)}
+@media (max-width:759px){
+  .hcard{padding:26px 18px 0}
+  .h1{font-size:clamp(31px,8.6vw,40px)}
+  .tabs{gap:8px;margin-top:18px}.tabs a{padding:10px 14px}
+  .hcard .cta-row{margin-top:18px}
+  .hnote{margin-top:14px;max-width:none}
+  .city{height:42%}
+  .sgrid .stg4{min-height:132px}
+  .cta-row .btn{width:100%}
+  .sorter .btn,.kara .btn{width:100%}
+  .strip{width:calc(100% + 2*var(--gut));max-width:none;margin-inline:calc(-1*var(--gut));aspect-ratio:2/1}
+}
+@media (min-width:760px){
+  section{padding:96px 0}
+  .bc{min-height:210px}
+  .strip{aspect-ratio:7/2;margin-bottom:-40px}.thread{padding-inline:24px}
+}
+@media (min-width:900px){.stages{align-items:center}.cond{padding:24px}}
+body{background:linear-gradient(rgba(242,245,249,.6),rgba(242,245,249,.6)),var(--pap) 0 0/256px,var(--bg)}
+@media (min-width:900px){.city{left:57%}.hcard .copy{max-width:600px}}
+@media (max-width:759px){.out{min-height:152px}.tlsent{min-height:3em}.tlru{min-height:4.6em}.cupcap{min-height:82px}}
+@media (max-width:759px){.bin{min-height:316px}.bin.wech,.bin.gen{min-height:286px}}
+</style>
 </head>
 <body>
 
@@ -678,6 +772,7 @@ html.gs .rv{transition:none}
       <span class="tagpill"><svg class="ic"><use href="#i-message-circle"/></svg>История · 3 карточки</span>
       <h2 class="h2">как я ехал zu Bahnhof</h2>
     </div>
+    <img class="strip" src="../media/ph-bahnhof.webp" width="900" height="360" alt="" aria-hidden="true" loading="lazy" decoding="async">
     <div class="thread">
       <article class="post">
         <div class="who"><span class="av">S</span><div><b>stellas</b><small>немецкий без воды</small></div><span class="cnt">1/3</span></div>
@@ -716,11 +811,11 @@ html.gs .rv{transition:none}
       <p class="lede dash" style="margin-inline:auto">Предлог короткий. Стоит перед словом. Говорит, где, когда, как и почему. И ещё требует падеж. Как бариста, который требует назвать имя.</p>
     </div>
     <div class="bento">
-      <a class="bc or" href="#place"><span class="bnum">01</span><h3>Место</h3><p>Wo? Wohin? Woher? Где, куда, откуда</p><div class="preps"><span>in</span><span>an</span><span>auf</span><span>unter</span><span>zwischen</span></div><span class="obj" aria-hidden="true">📍</span></a>
-      <a class="bc gr tall" href="#how"><span class="bnum">03</span><h3>Способ</h3><p>Wie? Каким образом, с чем, без чего</p><div class="preps"><span>mit</span><span>ohne</span><span>für</span><span>statt</span><span>außer</span></div><span class="obj" aria-hidden="true">☕</span></a>
-      <a class="bc in" href="#time"><span class="bnum">02</span><h3>Время</h3><p>Wann? Seit wann? Wie lange?</p><div class="preps"><span>um</span><span>seit</span><span>bis</span><span>während</span></div><span class="obj" aria-hidden="true">⏰</span></a>
-      <a class="bc lt" href="#why"><span class="bnum">04</span><h3>Причина</h3><p>Warum? Из-за чего, несмотря на что</p><div class="preps"><span>wegen</span><span>trotz</span><span>dank</span></div><span class="obj" aria-hidden="true">🧾</span></a>
-      <a class="bc lt" href="#cases"><span class="bnum">05</span><h3>Падежные</h3><p>Кто с каким падежом дружит</p><div class="preps"><span>Dativ</span><span>Akkusativ</span><span>Genitiv</span></div><span class="obj" aria-hidden="true">📋</span></a>
+      <a class="bc or" href="#place"><img class="phx" src="../media/ph-ort.webp" width="420" height="560" alt="" aria-hidden="true" loading="lazy" decoding="async"><span class="bnum">01</span><h3>Место</h3><p>Wo? Wohin? Woher? Где, куда, откуда</p><div class="preps"><span>in</span><span>an</span><span>auf</span><span>unter</span><span>zwischen</span></div><span class="obj" aria-hidden="true">📍</span></a>
+      <a class="bc gr tall" href="#how"><img class="phx" src="../media/ph-art.webp" width="460" height="613" alt="" aria-hidden="true" loading="lazy" decoding="async"><span class="bnum">03</span><h3>Способ</h3><p>Wie? Каким образом, с чем, без чего</p><div class="preps"><span>mit</span><span>ohne</span><span>für</span><span>statt</span><span>außer</span></div><span class="obj" aria-hidden="true">☕</span></a>
+      <a class="bc in" href="#time"><img class="phx" src="../media/ph-zeit.webp" width="420" height="560" alt="" aria-hidden="true" loading="lazy" decoding="async"><span class="bnum">02</span><h3>Время</h3><p>Wann? Seit wann? Wie lange?</p><div class="preps"><span>um</span><span>seit</span><span>bis</span><span>während</span></div><span class="obj" aria-hidden="true">⏰</span></a>
+      <a class="bc lt" href="#why"><img class="phx" src="../media/ph-grund.webp" width="420" height="560" alt="" aria-hidden="true" loading="lazy" decoding="async"><span class="bnum">04</span><h3>Причина</h3><p>Warum? Из-за чего, несмотря на что</p><div class="preps"><span>wegen</span><span>trotz</span><span>dank</span></div><span class="obj" aria-hidden="true">🧾</span></a>
+      <a class="bc lt" href="#cases"><img class="phx" src="../media/ph-faelle.webp" width="420" height="560" alt="" aria-hidden="true" loading="lazy" decoding="async"><span class="bnum">05</span><h3>Падежные</h3><p>Кто с каким падежом дружит</p><div class="preps"><span>Dativ</span><span>Akkusativ</span><span>Genitiv</span></div><span class="obj" aria-hidden="true">📋</span></a>
     </div>
     <div class="cta-row" style="justify-content:center"><a class="btn wide" href="#steps">Пройти по порядку</a></div>
   </div>
@@ -947,7 +1042,7 @@ html.gs .rv{transition:none}
           <h5>RESTAURANT · ЧЕК № 1</h5>
           <div class="sub">причины закрытия</div>
           <div id="rlines"></div>
-          <div class="total"><span>ИТОГО</span><span>Genitiv × 7</span></div>
+          <div class="total"><span>ИТОГО</span><span>Genitiv × 6</span></div>
         </div>
       </div>
     </div>
@@ -1174,7 +1269,7 @@ function prInit(){
   /* ---------- 4 stages ---------- */
   (function(){
     var S = [
-      {t:'Ich gehe <u>___</u> Kino.', v:['in','двойной агент: то Dat, то Akk','Wohin? Иду куда-то. Движение','in das → ins Kino'], a:'ins Kino', c:'akk', s:'Ich gehe ins Kino.'},
+      {t:'Ich gehe <u>___</u> Kino.', v:['in','двойной агент: то Dat, то Akk','Wohin? Иду куда-то. Движение','in das → ins Kino'], a:'ins', c:'akk', s:'Ich gehe ins Kino.'},
       {t:'Das Buch liegt <u>___</u> Tisch.', v:['auf','двойной агент: то Dat, то Akk','Wo? Лежит. Никуда не идёт','auf dem Tisch'], a:'auf dem', c:'dat', s:'Das Buch liegt auf dem Tisch.'},
       {t:'Ich fahre <u>___</u> Bus.', v:['mit','только Dativ. Без вариантов','не нужен. mit решил за тебя','der Bus → mit dem Bus'], a:'mit dem', c:'dat', s:'Ich fahre mit dem Bus.'},
       {t:'Das Geschenk ist <u>___</u> dich.', v:['für','только Akkusativ. DOGFU','не нужен. für решил за тебя','du → für dich'], a:'für', c:'akk', s:'Das Geschenk ist für dich.'},
@@ -1553,5 +1648,60 @@ function prInit(){
 if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', prInit); else prInit();
 </script>
 
+<script data-polish>
+(function(){
+  function go(){
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+  var G=window.gsap, ST=window.ScrollTrigger, MP=window.MotionPathPlugin, calm=matchMedia('(prefers-reduced-motion: reduce)').matches, A=G&&!calm, NS='http://www.w3.org/2000/svg';
+  function mk(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+
+  /* rule scene: Wohin draws the flight path from the hand to the place, Wo keeps only a shadow */
+  (function(){
+    var room=$('#room'), ball=$('#ball'); if(!room||!ball) return;
+    var svg=mk('svg',{'class':'arc','aria-hidden':'true'},room), p=mk('path',{},svg), h=mk('path',{'class':'hd'},svg), sh=document.createElement('i'), tl=null, last='';
+    sh.className='shade'; sh.setAttribute('aria-hidden','true'); room.appendChild(sh);
+    function draw(){
+      var x=parseFloat(ball.style.left), y=parseFloat(ball.style.top), akk=room.classList.contains('akk'), key=x+'|'+y+'|'+akk; if(key===last) return; last=key;
+      var w=room.clientWidth, H=room.clientHeight, X=x/100*w, Y=y/100*H, r=w*.0425*(parseFloat(ball.style.scale)||1);
+      var onTable=x>28&&x<72&&y<52&&y>30, hang=y<40;
+      sh.style.left=x+'%'; sh.style.top=(onTable?51.4:hang?99:Math.min(y+r/H*100+.6,97))+'%'; sh.style.opacity=hang?0:1;
+      if(tl){tl.kill();tl=null}
+      if(!akk){ svg.style.display='none'; return }
+      svg.style.display='';
+      var sx=w*.13, sy=H*.14, ex=X, ey=Y-r-7, cx=(sx+ex)/2, cy=Math.min(sy,ey)-H*.06;
+      if(x<14){cx=w*.24;cy=H*.2;ex=X+r+6;ey=Y}
+      p.setAttribute('d','M'+sx+' '+sy+' Q'+cx+' '+cy+' '+ex+' '+ey);
+      var an=Math.atan2(ey-cy,ex-cx), a1=an+2.55, a2=an-2.55;
+      h.setAttribute('d','M'+(ex+11*Math.cos(a1))+' '+(ey+11*Math.sin(a1))+' L'+ex+' '+ey+' L'+(ex+11*Math.cos(a2))+' '+(ey+11*Math.sin(a2)));
+      if(!A) return;
+      tl=G.timeline(); tl.fromTo(svg,{clipPath:'inset(-20% 100% -20% 0%)',opacity:1},{clipPath:'inset(-20% -5% -20% 0%)',duration:.95,ease:'power1.in'}).fromTo(sh,{scaleX:.2,opacity:0},{scaleX:1,opacity:hang?0:1,duration:.25},.8);
+    }
+    draw(); new MutationObserver(draw).observe(ball,{attributes:true,attributeFilter:['style']}); new MutationObserver(draw).observe(room,{attributes:true,attributeFilter:['class']});
+    addEventListener('resize',function(){last='';draw()});
+  })();
+
+  if(!A||!ST) return;
+  /* hero: the ball travels over the roofs, on, between and behind, then stays */
+  (function(){
+    var svg=$('.city > svg'); if(!svg||!MP) return;
+    var tall=$$('.tower',svg)[4], g=mk('g',{},null), b=mk('circle',{r:15,fill:'#F29E1F'},g); mk('circle',{cx:-5,cy:-5,r:5,fill:'#FFE3B8'},g);
+    svg.appendChild(g); var phone=innerWidth<900, S0=phone?475:181; G.set(g,{x:S0,y:-60});
+    var roofs=phone?[[475,155],[262,211],[181,127]]:[[181,127],[374,7],[262,211]], tl=G.timeline({delay:1.2});
+    roofs.forEach(function(r,i){
+      var a=i?roofs[i-1]:[S0,-60];
+      if(!i) tl.to(g,{y:r[1],duration:.55,ease:'power2.in'});
+      else tl.to(g,{motionPath:{path:[{x:a[0],y:a[1]},{x:(a[0]+r[0])/2,y:Math.min(a[1],r[1])-55},{x:r[0],y:r[1]}],curviness:1.5},duration:.62,ease:'power1.inOut'});
+      tl.to(g,{scaleY:.72,scaleX:1.2,svgOrigin:r[0]+' '+(r[1]+15),duration:.08,yoyo:true,repeat:1});
+    });
+  })();
+  /* photos: slow drift inside the cut-out, strip opens like a train door */
+  $$('.bc .phx').forEach(function(m){ G.fromTo(m,{yPercent:-4,scale:1.14},{yPercent:4,scale:1.14,ease:'none',scrollTrigger:{trigger:m.parentNode,start:'top bottom',end:'bottom top',scrub:true}}) });
+  var s=$('.strip'); if(s) G.fromTo(s,{objectPosition:'20% 60%',scale:1.05},{objectPosition:'80% 60%',scale:1,ease:'none',scrollTrigger:{trigger:s,start:'top bottom',end:'bottom top',scrub:true}});
+  /* quiz feedback */
+  var q=$('.quiz'); if(q) q.addEventListener('click',function(e){var b=e.target.closest('.qo button'); if(!b) return; setTimeout(function(){ b.classList.contains('bad')?G.fromTo(b,{x:-8},{x:0,duration:.6,ease:'elastic.out(1.2,.3)'}):b.classList.contains('ok')&&G.fromTo(b,{scale:.95},{scale:1,duration:.5,ease:'back.out(3)'}) },30)});
+  }
+  document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();
+})();
+</script>
 </body>
 </html>
